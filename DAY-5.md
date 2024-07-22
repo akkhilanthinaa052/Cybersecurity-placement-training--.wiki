@@ -1,5 +1,4 @@
 
-
 DAY 5
 AES ENCRYPTION:-
 Step 1:Go to the browser and search AES Encryption and decryption 
@@ -13,4 +12,7 @@ Step 6:It shows the result
 ![WhatsApp Image 2024-07-22 at 1 44 27 PM](https://github.com/user-attachments/assets/23a09cf6-7f7c-4f37-9f34-f207874f444a)
 ![WhatsApp Image 2024-07-22 at 1 45 41 PM](https://github.com/user-attachments/assets/3b2087f2-e395-441e-b037-86ab0eb871ca)
 ![WhatsApp Image 2024-07-22 at 1 46 09 PM](https://github.com/user-attachments/assets/738c2cb1-1351-411c-9cbd-9ffb9d27c4f8)
+![WhatsApp Image 2024-07-22 at 2 07 06 PM](https://github.com/user-attachments/assets/059f9e5c-b369-4276-935c-97b6f9a49339)
+![WhatsApp Image 2024-07-22 at 2 07 07 PM](https://github.com/user-attachments/assets/7e7cbcda-94c3-4fb3-9ef6-a661f72d42b8)
+
 
